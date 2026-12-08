@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Campus Bites Web Application",
+    "icon": "bi-window-stack",
+    "category": "Front-End Web Development",
+    "filter": "Web Development",
+    "date": "2026",
+    "summary": "Designed and built a responsive multi-device campus dining web interface featuring custom navigation, interactive menu cards, and accessible order/feedback forms.",
+    "technologies": ["HTML", "CSS", "Bootstrap"],
+    "linkText": "View Code",
+    "linkIcon": "bi-github",
+    "linkUrl": "skills.html"
+  },
+  {
+    "title": "Business Intelligence Sales Dashboard",
+    "icon": "bi-bar-chart-line",
+    "category": "Data Analytics & Visualization",
+    "filter": "Data Analytics",
+    "date": "2026",
+    "summary": "Cleaned multi-table transactional datasets and built an interactive Power BI dashboard tracking regional revenue trends, KPI variance, and customer retention.",
+    "technologies": ["Power BI", "SQL", "Excel"],
+    "linkText": "Case Summary",
+    "linkIcon": "bi-box-arrow-up-right",
+    "linkUrl": "skills.html"
+  },
+  {
+    "title": "Relational Database & Stored Procedures",
+    "icon": "bi-database",
+    "category": "Advanced Databases",
+    "filter": "Database Design",
+    "date": "2026",
+    "summary": "Engineered normalized relational schemas, transactional stored procedures with error handling, cursor-based batch updates, and analytical reporting queries in MySQL.",
+    "technologies": ["MySQL", "SQL", "Database Design"],
+    "linkText": "View Queries",
+    "linkIcon": "bi-github",
+    "linkUrl": "skills.html"
+  },
+  {
+    "title": "Automated Smoke Test Suite",
+    "icon": "bi-robot",
+    "category": "QA Automation",
+    "filter": "QA Automation",
+    "date": "Summer 2026",
+    "summary": "Developed end-to-end browser automation scripts using Playwright and JavaScript to streamline regression and smoke testing across web deployment workflows.",
+    "technologies": ["JavaScript", "Playwright", "Git & GitHub"],
+    "linkText": "Related Experience",
+    "linkIcon": "bi-briefcase",
+    "linkUrl": "experience.html"
+  }
+]
